@@ -1,0 +1,6 @@
+name,email,rollNo,department,studentClass,attendance,marks,feesPending
+Suresh Raina,suresh@example.com,CS2104,CSE,Year 3,85,85,5000
+Pooja Hegde,pooja@example.com,EC2103,ECE,Year 2,92,92,0
+Vikram Singh,vikram@example.com,ME2103,MECH,Year 4,75,75,15000
+Neha Kakkar,neha@example.com,CV2102,CIVIL,Year 1,88,88,0
+Amitabh Bachchan,amitabh@example.com,CS2105,CSE,Year 3,60,60,25000
